@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: "Times New Roman", Times, "Noto Serif", serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: normal;
+  word-spacing: normal;
+  background: #ffffff;
+  color: #000000;
+}
+
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+.bocuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cot-trai {
+  text-align: center;
+}
+
+.cot-trai img {
+  max-width: 100%;
+  height: auto;
+}
+
+.nhanmuc {
+  display: inline-block;
+  background: #FFC0CB;
+  color: #000000;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 4px 10px;
+  margin: 0;
+}
+
+ul {
+  margin: 8px 0 16px;
+  line-height: 1.9;
+}
+
+.ds-vuong {
+  list-style-type: square;
+}
+
+.ds-tron {
+  list-style-type: circle;
+}
+
+.ban-quyen {
+  color: #0000EE;
+  text-decoration: underline;
+  text-align: center;
+  margin: 16px 0 0;
+}
+
+/* Điện thoại: chuyển về 1 cột */
+@media (max-width: 600px) {
+  body {
+    padding: 14px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .bocuc-2-cot {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cot-trai img {
+    max-width: 160px;
+  }
+}

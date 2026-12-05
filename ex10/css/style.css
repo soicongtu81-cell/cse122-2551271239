@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #eef2f7;
+  color: #1e293b;
+  font-family: Arial, "Helvetica Neue", Helvetica, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.trang {
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.the-form {
+  width: 100%;
+  max-width: 660px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+}
+
+.the-form header {
+  background: #0f766e;
+  color: #ffffff;
+  padding: 20px 26px;
+}
+
+.the-form h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 13px;
+}
+
+form {
+  padding: 22px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  min-width: 0;
+}
+
+label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dbe4f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #0f766e;
+  outline-offset: 1px;
+  border-color: #0f766e;
+}
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dong-checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: #0f766e;
+  flex-shrink: 0;
+}
+
+.dong-checkbox label {
+  margin: 0;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+.dong-nut {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nut {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.nut-gui:hover {
+  background: #115e59;
+}
+
+.nut-nhap-lai {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.nut-nhap-lai:hover {
+  background: #cbd5e1;
+}
+
+@media (max-width: 560px) {
+  .trang {
+    padding: 16px 10px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .the-form header,
+  form {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .nut {
+    flex: 1;
+  }
+}
