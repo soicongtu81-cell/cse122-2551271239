@@ -1,0 +1,83 @@
+:root {
+    --mau-nen: #FFFDE7;
+    --mau-vien: #9E9E9E;
+    --mau-do: #D40000;
+    --mau-xanh: #0033CC;
+    --mau-hong: #FFD9E6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 16px;
+    display: flex;
+    justify-content: center;
+    font-family: "Times New Roman", Times, "Noto Serif", serif;
+}
+
+.khung-tho {
+    width: 640px;
+    max-width: 100%;
+    padding: 24px;
+    text-align: center;
+    background: var(--mau-nen);
+    border: 1px solid var(--mau-vien);
+}
+
+h1 {
+    margin: 0 0 20px;
+    padding: 6px 0;
+    font-size: 26px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--mau-do);
+    background: var(--mau-hong);
+}
+
+.kho {
+    margin: 0;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.xanh {
+    color: var(--mau-xanh);
+}
+
+.do {
+    color: var(--mau-do);
+}
+
+hr {
+    width: 55%;
+    margin: 16px auto;
+    border: 0;
+    border-top: 1px solid var(--mau-xanh);
+}
+
+/* Điện thoại */
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .khung-tho {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .kho {
+        font-size: 16px;
+    }
+
+    hr {
+        width: 70%;
+    }
+}
