@@ -19,6 +19,9 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex15/index.html` - Giao diện máy tính bỏ túi
 - `ex15/css/style.css` - Định dạng máy tính, lưới phím và responsive
 - `ex15/js/script.js` - Xử lý bàn phím chuột và tính biểu thức an toàn
+- `ex16/index.html` - Giao diện ứng dụng danh sách việc cần làm
+- `ex16/css/style.css` - Định dạng khung, danh sách và responsive
+- `ex16/js/script.js` - Thêm, đánh dấu và xóa công việc
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
