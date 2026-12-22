@@ -35,6 +35,9 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex20/css/style.css` - Giao diện khung ảnh, thanh nút, responsive và dark mode
 - `ex20/js/script.js` - Chuyển hiệu ứng và trạng thái active cho 13 nút
 - `ex20/images/hoahong.gif` - Hình ảnh hoa hồng dùng trong bài 20
+- `ex21/index.html` - Cổng thông tin bốn vùng với CSS Grid Areas
+- `ex21/css/style.css` - Bố cục banner, menu, nội dung, quảng cáo và responsive
+- `ex21/images/` - Logo, nền banner và hai ảnh quảng cáo của bài 21
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
