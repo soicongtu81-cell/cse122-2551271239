@@ -161,22 +161,6 @@ code {
   outline-offset: 3px;
 }
 
-.author-info {
-  min-height: 44px;
-  display: grid;
-  place-items: center;
-  padding: 8px 16px;
-  border-top: 1px solid var(--border-color);
-  background: var(--card-background);
-  color: var(--text-color);
-  font-size: 14px;
-  text-align: center;
-  transition:
-    background-color var(--color-duration) ease,
-    border-color var(--color-duration) ease,
-    color var(--color-duration) ease;
-}
-
 @media (max-width: 768px) {
   .theme-page {
     padding: 20px 12px;
