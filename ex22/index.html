@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nguyễn Quang Vinh - MSSV: 2551271239">
+  <title>Chế độ Tối / Sáng - Nguyễn Quang Vinh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="theme-page">
+    <header class="theme-header">
+      <h1>Chế độ Tối / Sáng</h1>
+      <button
+        class="theme-toggle"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Bật chế độ tối"
+        aria-controls="theme-status"
+      >
+        <span class="toggle-thumb" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <p class="theme-status" id="theme-status" aria-live="polite">
+      Đang sử dụng chế độ sáng
+    </p>
+
+    <section class="theme-grid" aria-label="Giới thiệu chế độ giao diện">
+      <article class="theme-card">
+        <h2>CSS Variables</h2>
+        <p>Các biến màu trong <code>:root</code> giúp đồng bộ nền, chữ, viền và màu nhấn.</p>
+      </article>
+
+      <article class="theme-card">
+        <h2>Chuyển đổi bằng JS</h2>
+        <p>JavaScript thêm hoặc xóa class chế độ tối trên phần tử <code>body</code>.</p>
+      </article>
+
+      <article class="theme-card">
+        <h2>Hiệu ứng chuyển màu</h2>
+        <p>Thuộc tính <code>transition</code> tạo chuyển động mượt khi các màu thay đổi.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="author-info">Nguyễn Quang Vinh — MSSV: 2551271239</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
