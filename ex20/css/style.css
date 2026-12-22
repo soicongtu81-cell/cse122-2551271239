@@ -1,0 +1,255 @@
+:root {
+  --frame-background: #1c2226;
+  --page-background: #eef2f5;
+  --frame-text: #ffffff;
+  --button-background: #343a40;
+  --button-text: #ffffff;
+  --active-button: #0d6efd;
+  --border-radius: 12px;
+  --focus-ring: #2563eb;
+  --gold-start: #fff2a8;
+  --gold-middle: #d4af37;
+  --gold-end: #fff7c2;
+  --effect-duration: 420ms;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page-background);
+  background-attachment: fixed;
+  color: var(--frame-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.effect-lab {
+  min-height: calc(100vh - 44px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 28px 16px;
+}
+
+.image-frame {
+  width: min(480px, 100%);
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  border-radius: var(--border-radius);
+  background: var(--frame-background);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+}
+
+.effect-image {
+  display: block;
+  width: min(400px, 100%);
+  height: auto;
+  border-radius: 8px;
+  transition:
+    filter var(--effect-duration) ease,
+    transform var(--effect-duration) ease,
+    opacity var(--effect-duration) ease,
+    clip-path var(--effect-duration) ease,
+    box-shadow var(--effect-duration) ease;
+}
+
+.effect-image.is-gray {
+  filter: grayscale(1);
+}
+
+.effect-image.is-xray {
+  filter: grayscale(1) contrast(1.5) brightness(1.2) invert(0.15);
+}
+
+.effect-image.is-invert {
+  filter: invert(1);
+}
+
+.effect-image.is-flip-h {
+  transform: scaleX(-1);
+}
+
+.effect-image.is-flip-v {
+  transform: scaleY(-1);
+}
+
+.effect-image.is-glow {
+  filter: brightness(1.12);
+  box-shadow: 0 0 22px rgba(255, 221, 128, 0.95);
+}
+
+.effect-image.is-shadow {
+  filter: drop-shadow(7px 7px 5px rgba(0, 0, 0, 0.7));
+}
+
+.effect-image.is-bold-shadow {
+  filter: drop-shadow(12px 12px 8px rgba(0, 0, 0, 0.9));
+  box-shadow: 8px 8px 18px rgba(0, 0, 0, 0.65);
+}
+
+.effect-image.is-drop-shadow {
+  filter: drop-shadow(14px 16px 10px rgba(0, 0, 0, 0.8));
+}
+
+.effect-image.is-blur {
+  filter: blur(5px);
+}
+
+.effect-image.is-wave {
+  filter: url("#song");
+}
+
+.effect-image.is-mask {
+  clip-path: ellipse(48% 42% at 50% 50%);
+}
+
+.effect-image.is-alpha {
+  opacity: 0.35;
+}
+
+.artistic-title {
+  margin: 0;
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, var(--gold-start), var(--gold-middle), var(--gold-end));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.5));
+}
+
+.effect-toolbar {
+  width: min(820px, 100%);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.effect-button {
+  min-height: 40px;
+  padding: 8px 13px;
+  border: 1px solid #6c757d;
+  border-radius: 8px;
+  background: var(--button-background);
+  color: var(--button-text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.effect-button:hover {
+  transform: translateY(-1px);
+  border-color: var(--active-button);
+}
+
+.effect-button.is-active {
+  border-color: var(--active-button);
+  background: var(--active-button);
+}
+
+.effect-button:focus-visible,
+.effect-image:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.author-info {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 8px 16px;
+  background: #111827;
+  color: #f9fafb;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .effect-lab {
+    padding: 20px 12px;
+  }
+
+  .image-frame {
+    padding: 20px;
+  }
+
+  .effect-toolbar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .effect-lab {
+    justify-content: flex-start;
+  }
+
+  .image-frame {
+    padding: 16px;
+  }
+
+  .artistic-title {
+    font-size: 26px;
+  }
+
+  .effect-button {
+    flex: 1 1 110px;
+  }
+}
+
+@media (max-width: 480px) {
+  .effect-lab {
+    gap: 12px;
+    padding: 12px 8px;
+  }
+
+  .image-frame {
+    padding: 12px 8px;
+  }
+
+  .artistic-title {
+    font-size: 22px;
+  }
+
+  .effect-button {
+    flex-basis: 92px;
+    min-height: 38px;
+    padding-inline: 8px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-background: #111827;
+  }
+
+  .effect-lab {
+    background: #111827;
+  }
+}
