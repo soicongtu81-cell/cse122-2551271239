@@ -31,6 +31,10 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex19/index.html` - Trang giới thiệu địa danh Mũi Né
 - `ex19/css/style.css` - Bố cục hai cột, tiêu đề bóng và khung nét đứt
 - `ex19/images/muine.jpg` - Ảnh đồi cát Mũi Né
+- `ex20/index.html` - Phòng thí nghiệm 13 hiệu ứng ảnh CSS3 và SVG
+- `ex20/css/style.css` - Giao diện khung ảnh, thanh nút, responsive và dark mode
+- `ex20/js/script.js` - Chuyển hiệu ứng và trạng thái active cho 13 nút
+- `ex20/images/hoahong.gif` - Hình ảnh hoa hồng dùng trong bài 20
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
