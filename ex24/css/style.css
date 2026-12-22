@@ -86,7 +86,7 @@ body {
 
 .plan-hot {
   min-height: 380px;
-  border: 2px solid var(--accent-color);
+  border: 2px solid #4f46e5;
   transform: translateY(-10px);
   box-shadow: 0 16px 34px var(--accent-shadow);
 }
