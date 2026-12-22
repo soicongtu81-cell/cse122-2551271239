@@ -1,0 +1,11 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Trình soạn thảo / IDE
+.vscode/
+.idea/
+
+# Thư viện & file tạm
+node_modules/
+*.log
