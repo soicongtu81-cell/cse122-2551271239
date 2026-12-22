@@ -8,6 +8,10 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex12/css/style.css` — Định dạng giao diện, biến CSS và responsive
 - `ex12/js/script.js` — Xu ly lich, loi va loi chao theo gio
 - `ex12/images/` — Hình ảnh minh họa
+- `ex13/index.html` — Trang đồng hồ số thời gian thực
+- `ex13/css/style.css` — Giao diện đồng hồ, biến CSS và responsive
+- `ex13/js/script.js` — Cập nhật giờ bằng setInterval và lời chào
+- `ex13/images/` — Hình ảnh các chữ số 00.gif đến 09.gif và haicham.gif
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
