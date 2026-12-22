@@ -41,6 +41,9 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex22/index.html` - Giao diện chuyển đổi chế độ sáng và tối
 - `ex22/css/style.css` - CSS Variables, thanh gạt, thẻ nội dung và responsive
 - `ex22/js/script.js` - Xử lý bật/tắt dark mode và trạng thái truy cập
+- `ex23/index.html` - Thư viện ảnh danh thắng với hiệu ứng hover zoom
+- `ex23/css/style.css` - Lưới ảnh ba cột, lớp phủ gradient và responsive
+- `ex23/images/` - Sáu ảnh danh thắng Việt Nam
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
