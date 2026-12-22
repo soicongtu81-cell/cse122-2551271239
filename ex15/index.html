@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Máy tính bỏ túi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="calculator-page">
+    <section class="calculator" aria-label="Máy tính bỏ túi">
+      <div class="screen" aria-live="polite" aria-atomic="true">
+        <div class="expression" id="expression" aria-label="Biểu thức"></div>
+        <output class="result" id="result" aria-label="Kết quả">0</output>
+      </div>
+
+      <div class="keypad" aria-label="Bàn phím máy tính">
+        <button type="button" class="key key-clear" data-action="clear" aria-label="Xóa sạch">C</button>
+        <button type="button" class="key key-operation" data-value="(" aria-label="Mở ngoặc">(</button>
+        <button type="button" class="key key-operation" data-value=")" aria-label="Đóng ngoặc">)</button>
+        <button type="button" class="key key-operation" data-value="÷" aria-label="Chia">÷</button>
+
+        <button type="button" class="key" data-value="7" aria-label="Số 7">7</button>
+        <button type="button" class="key" data-value="8" aria-label="Số 8">8</button>
+        <button type="button" class="key" data-value="9" aria-label="Số 9">9</button>
+        <button type="button" class="key key-operation" data-value="×" aria-label="Nhân">×</button>
+
+        <button type="button" class="key" data-value="4" aria-label="Số 4">4</button>
+        <button type="button" class="key" data-value="5" aria-label="Số 5">5</button>
+        <button type="button" class="key" data-value="6" aria-label="Số 6">6</button>
+        <button type="button" class="key key-operation" data-value="-" aria-label="Trừ">-</button>
+
+        <button type="button" class="key" data-value="1" aria-label="Số 1">1</button>
+        <button type="button" class="key" data-value="2" aria-label="Số 2">2</button>
+        <button type="button" class="key" data-value="3" aria-label="Số 3">3</button>
+        <button type="button" class="key key-operation" data-value="+" aria-label="Cộng">+</button>
+
+        <button type="button" class="key key-zero" data-value="0" aria-label="Số 0">0</button>
+        <button type="button" class="key" data-value="." aria-label="Dấu thập phân">.</button>
+        <button type="button" class="key key-operation" data-value="%" aria-label="Chia lấy dư">%</button>
+        <button type="button" class="key key-equal" data-action="calculate" aria-label="Tính kết quả">=</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
