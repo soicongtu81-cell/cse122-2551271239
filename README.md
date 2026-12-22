@@ -28,6 +28,9 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex18/index.html` - Bài viết Bông điên điển và hộp Hương vị miền Nam
 - `ex18/css/style.css` - Bố cục bài báo, danh sách hai cột và responsive
 - `ex18/images/Diendien.jpg` - Ảnh minh họa bông điên điển
+- `ex19/index.html` - Trang giới thiệu địa danh Mũi Né
+- `ex19/css/style.css` - Bố cục hai cột, tiêu đề bóng và khung nét đứt
+- `ex19/images/muine.jpg` - Ảnh đồi cát Mũi Né
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
