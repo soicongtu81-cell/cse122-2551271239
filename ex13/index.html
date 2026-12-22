@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dong ho so dien tu thoi gian thuc theo gio he thong">
+  <title>Dong ho dien tu thoi gian thuc</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="clock-page">
+    <article class="clock-card" aria-label="Ung dung dong ho dien tu">
+      <header class="clock-header" aria-hidden="true"></header>
+
+      <section class="clock-panel" id="digital-clock" aria-label="Dong ho hien tai">
+        <div class="clock-display" aria-live="off">
+          <img class="digit" id="hour-tens" src="images/00.gif" alt="0" width="16" height="21">
+          <img class="digit" id="hour-units" src="images/00.gif" alt="0" width="16" height="21">
+          <img class="separator" src="images/haicham.gif" alt="" width="16" height="21" aria-hidden="true">
+          <img class="digit" id="minute-tens" src="images/00.gif" alt="0" width="16" height="21">
+          <img class="digit" id="minute-units" src="images/00.gif" alt="0" width="16" height="21">
+          <img class="separator" src="images/haicham.gif" alt="" width="16" height="21" aria-hidden="true">
+          <img class="digit" id="second-tens" src="images/00.gif" alt="0" width="16" height="21">
+          <img class="digit" id="second-units" src="images/00.gif" alt="0" width="16" height="21">
+        </div>
+      </section>
+
+      <p class="greeting" id="greeting" aria-live="polite">Chào buổi sáng</p>
+    </article>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
