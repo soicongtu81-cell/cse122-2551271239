@@ -22,6 +22,9 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex16/index.html` - Giao diện ứng dụng danh sách việc cần làm
 - `ex16/css/style.css` - Định dạng khung, danh sách và responsive
 - `ex16/js/script.js` - Thêm, đánh dấu và xóa công việc
+- `ex17/index.html` - Giao diện biểu mẫu đăng ký tài khoản
+- `ex17/css/style.css` - Định dạng trường hợp lệ, lỗi và responsive
+- `ex17/js/script.js` - Kiểm tra dữ liệu biểu mẫu khi nhập và gửi
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
