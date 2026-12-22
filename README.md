@@ -12,6 +12,10 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex13/css/style.css` — Giao diện đồng hồ, biến CSS và responsive
 - `ex13/js/script.js` — Cập nhật giờ bằng setInterval và lời chào
 - `ex13/images/` — Hình ảnh các chữ số 00.gif đến 09.gif và haicham.gif
+- `ex14/index.html` - Trang chuyên đề giới thiệu 6 kỳ quan thiên nhiên
+- `ex14/css/style.css` - Giao diện lưới thẻ, responsive và dark mode
+- `ex14/js/script.js` - Kết xuất danh sách kỳ quan từ mảng dữ liệu JavaScript
+- `ex14/images/` - Hình ảnh 6 kỳ quan thiên nhiên Việt Nam
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
