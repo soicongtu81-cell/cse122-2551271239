@@ -38,6 +38,9 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex21/index.html` - Cổng thông tin bốn vùng với CSS Grid Areas
 - `ex21/css/style.css` - Bố cục banner, menu, nội dung, quảng cáo và responsive
 - `ex21/images/` - Logo, nền banner và hai ảnh quảng cáo của bài 21
+- `ex22/index.html` - Giao diện chuyển đổi chế độ sáng và tối
+- `ex22/css/style.css` - CSS Variables, thanh gạt, thẻ nội dung và responsive
+- `ex22/js/script.js` - Xử lý bật/tắt dark mode và trạng thái truy cập
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
