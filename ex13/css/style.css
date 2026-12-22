@@ -1,0 +1,171 @@
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --greeting-red: #c62828;
+  --page-background: #ffffff;
+  --clock-radius: 16px;
+  --spacing-small: 8px;
+  --spacing-medium: 16px;
+  --spacing-large: 24px;
+  --clock-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  --font-main: "Segoe UI", Arial, sans-serif;
+  --transition-fast: 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page-background);
+  color: var(--black);
+  font-family: var(--font-main);
+  background-attachment: fixed;
+}
+
+.clock-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-large);
+}
+
+.clock-card {
+  width: min(1120px, 100%);
+  text-align: center;
+}
+
+.clock-header {
+  display: none;
+}
+
+.clock-panel {
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--black);
+  border-radius: var(--clock-radius);
+  box-shadow: var(--clock-shadow);
+  transition: box-shadow var(--transition-fast);
+}
+
+.clock-panel:hover {
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.20);
+}
+
+.clock-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 28px);
+  width: 100%;
+  padding: var(--spacing-large);
+}
+
+.digit,
+.separator {
+  display: block;
+  width: clamp(42px, 7vw, 82px);
+  height: auto;
+  image-rendering: pixelated;
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.digit:hover {
+  transform: translateY(-2px);
+}
+
+.greeting {
+  min-height: 86px;
+  margin: 46px 0 0;
+  color: var(--greeting-red);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .clock-page {
+    align-items: flex-start;
+    padding: var(--spacing-large) var(--spacing-medium);
+  }
+
+  .clock-panel {
+    min-height: 210px;
+  }
+
+  .greeting {
+    margin-top: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .clock-page {
+    padding: var(--spacing-medium) 10px;
+  }
+
+  .clock-panel {
+    min-height: 160px;
+  }
+
+  .clock-display {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .digit,
+  .separator {
+    width: clamp(27px, 9.5vw, 48px);
+  }
+
+  .greeting {
+    min-height: 58px;
+  }
+}
+
+@media (max-width: 480px) {
+  .clock-panel {
+    min-height: 130px;
+  }
+
+  .clock-display {
+    gap: 5px;
+  }
+
+  .digit,
+  .separator {
+    width: clamp(22px, 9vw, 38px);
+  }
+
+  .greeting {
+    margin-top: 24px;
+  }
+}
+
+.digit:focus-visible,
+.separator:focus-visible,
+.clock-panel:focus-visible {
+  outline: 3px solid var(--greeting-red);
+  outline-offset: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-background: #121212;
+  }
+
+  .greeting {
+    --greeting-red: #ef5350;
+  }
+}
