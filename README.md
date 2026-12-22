@@ -16,6 +16,9 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex14/css/style.css` - Giao diện lưới thẻ, responsive và dark mode
 - `ex14/js/script.js` - Kết xuất danh sách kỳ quan từ mảng dữ liệu JavaScript
 - `ex14/images/` - Hình ảnh 6 kỳ quan thiên nhiên Việt Nam
+- `ex15/index.html` - Giao diện máy tính bỏ túi
+- `ex15/css/style.css` - Định dạng máy tính, lưới phím và responsive
+- `ex15/js/script.js` - Xử lý bàn phím chuột và tính biểu thức an toàn
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
