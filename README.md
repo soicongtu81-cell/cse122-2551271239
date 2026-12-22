@@ -44,6 +44,8 @@ Repository lưu trữ các bài thực hành HTML5 và CSS3 môn Thiết kế We
 - `ex23/index.html` - Thư viện ảnh danh thắng với hiệu ứng hover zoom
 - `ex23/css/style.css` - Lưới ảnh ba cột, lớp phủ gradient và responsive
 - `ex23/images/` - Sáu ảnh danh thắng Việt Nam
+- `ex24/index.html` - Bảng giá ba gói khoá học
+- `ex24/css/style.css` - Giao diện pricing table, gói nổi bật và responsive
 
 ## Công nghệ sử dụng
 - HTML5 (Semantic tags)
